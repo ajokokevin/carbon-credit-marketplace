@@ -1,0 +1,28 @@
+[project]
+name = 'carbon-credit-marketplace'
+description = ''
+authors = []
+telemetry = true
+cache_dir = '.\.cache'
+requirements = []
+[contracts.carbon-credit-token]
+path = 'contracts/carbon-credit-token.clar'
+clarity_version = 3
+epoch = '3.2'
+
+[contracts.carbon-project-verification]
+path = 'contracts/carbon-project-verification.clar'
+clarity_version = 3
+epoch = 'latest'
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
+
+[repl.remote_data]
+enabled = false
+api_url = 'https://api.hiro.so'
